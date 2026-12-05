@@ -1,0 +1,15 @@
+{
+ "schema": "cain42.repo_manifest.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "files": {
+  "LICENSE": "b15632aca779f9504099de522a39c6f2140f5414a24be4991cd073a902472440",
+  "README.md": "8598b7a9156c7db4fa4d39ed5d22b2ae6be2da5ae292b9c58d9da189723d414e",
+  "cain/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "cain/decidability/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "cain/decidability/stats.py": "81cc51ecb4392b407a689a09e7b3453009d9e505830cebb5bb3446110c4c45a5",
+  "repro/ksr46_nonstationary.py": "949393800e14b40397a3a84499e739481582fa6ccc6f23e93c344d8fefc3f3f3",
+  "repro/ksr47_hmm.py": "9978f6223e4226b412f0e52a1e57674b6ebc2048b686eaef78a047d6bb000b76",
+  "repro/ksr52_corpus_synthesis.py": "6a925c362efe560116461325e8fe4ba6fb1b105151c39fea26cf97d0d814180b"
+ },
+ "merkle_root": "f48deaca76fb2c4f792db17136ac2b7f21d2c90317fbda70520e66894a1f85b4"
+}
