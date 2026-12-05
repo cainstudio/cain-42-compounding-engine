@@ -15,9 +15,11 @@ Metrics:
 from __future__ import annotations
 import json, math, random, statistics, time
 from pathlib import Path
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from cain.decidability.stats import paired
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "artifacts" / "ksr47"
 OPS = ("breadth", "depth", "two_stage", "restart", "ensemble", "allocation")
 CYCLE = ("restart", "ensemble", "allocation", "two_stage", "breadth", "depth")
